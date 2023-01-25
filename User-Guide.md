@@ -6,6 +6,14 @@
 
 ## Windows
 
+### Automatic Download
+
+- In the IDE open `Settings > Languages & Frameworks > Common Lisp SDKs`, then click on `Download New SBCL SDK (Windows Only)`
+
+![](https://i.imgur.com/rN74PL3.png)
+
+- It just works!&trade; --Todd Howard (cca 2015, colorized)
+
 ### Manual Installation
 
 - Download SBCL from http://prdownloads.sourceforge.net/sbcl/sbcl-2.3.0-x86-64-windows-binary.msi and install it. 
