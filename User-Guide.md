@@ -86,3 +86,25 @@ Right click on folder and then "New > Asdf system/Common Lisp Lisp File/Common L
 Right click on a file in project explorer and pick Evaluate File option:
 
 ![](https://i.imgur.com/xztgECF.png)
+
+![](https://i.imgur.com/JYRjkcC.png)
+
+Alternatively, you can right click in any opened file and then select "Evaluate Current File"
+
+![](https://i.imgur.com/9Rd9LDs.png)
+
+### ...evaluate expressions?
+
+There are options when you right click:
+
+- `Evaluate Selected Region` will evaluate selected region as an expression. You can evaluate parts of toplevel expressions and inside comments.
+- - Default key combination: **Ctrl+Alt+R**
+
+- `Evaluate This S-Expression` will evaluate S-Expression cursor is in. Only right this expression will be evaluated, not whole toplevel. Will also select the evaluated expression.
+- - Default key combination: **Ctrl+Alt+F**
+
+- `Evaluate Previous S-Expression` will evaluate S-Expression left of cursor. Will also select the evaluated expression.
+- - Default key combination: **Ctrl+Alt+E**
+
+- `Evaluate Next S-Expression` will evaluate S-Expression cursor is in. Will also select the evaluated expression.
+- - Default key combination: **Ctrl+Alt+Q**
