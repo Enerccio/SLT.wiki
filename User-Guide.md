@@ -28,7 +28,7 @@
 
 ![](https://i.imgur.com/MRoOQBY.png)
 
-- Same with SBCL.core file. Then find your `setup.lisp` inside `quicklisp` folder in your home and add it to the sdk. Should look like this when filled:
+- You can do same with SBCL.core file but it is optional, alternatively you can supply your own core. Then find your `setup.lisp` inside `quicklisp` folder in your home and add it to the sdk. Should look like this when filled:
 
 ![](https://i.imgur.com/0cdfN8U.png)
 
@@ -42,7 +42,7 @@
 
 ## Mac 
 
-Since I don't own Mac you are on your own. But `brew` can probably be used or you can google how to get sbcl on mac. Rest should be the same for linux version.
+Since I don't own Mac you are on your own. But `brew` can probably be used or you can google how to get sbcl on mac. Rest should be the same as for linux version.
 
 ## Linux
 
@@ -52,6 +52,8 @@ Installing SBCL from repo works and usually all you need to enter into path is s
 
 `$ curl -o /tmp/ql.lisp http://beta.quicklisp.org/quicklisp.lisp`
 `$ sbcl --no-sysinit --no-userinit --load /tmp/ql.lisp --eval '(quicklisp-quickstart:install :path "~/.quicklisp") --quit`
+
+To set up SDK, follow `Windows` guide above but usually if sbcl is in path, simple `sbcl` is all that is required. Quicklisp path must be filled though.
 
 # Usage
 
