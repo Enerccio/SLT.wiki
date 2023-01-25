@@ -108,3 +108,71 @@ There are options when you right click:
 
 - `Evaluate Next S-Expression` will evaluate S-Expression cursor is in. Will also select the evaluated expression.
 - - Default key combination: **Ctrl+Alt+Q**
+
+![](https://i.imgur.com/1SGXsy8.png)
+
+### ...debug my code?
+
+As of 0.3.0, only interactive debugger is implemented. If failure happens, `SBCL Debuggers` panel will be selected and `Debugger #N` will be there:
+
+![](https://i.imgur.com/1SGXsy8.png)
+
+You can select actions what to do on the left. If actions require parameters you will be prompted to input them:
+
+![](https://i.imgur.com/Z9MwGfo.png)
+
+You can also click on frames to see variables. Click on frame will also open up source location, if available.
+
+*todo add example from linux, I have no sources on windows*
+
+![](https://i.imgur.com/dEFEuCQ.png)
+
+You can use `Frame REPL` to evaluate code in that frame. Alternatively, you can click on locals to enter inspector:
+
+![](https://i.imgur.com/8JlJ1kR.png)
+
+In inspector you can click on more links and/or use arrows to move in history. Refresh will refresh inspector contents on change. 
+
+### ...learn more about a symbol? 
+
+Hovering over a symbol will show documentation retrieved from SBCL:
+
+![](https://i.imgur.com/N47S3lS.png)
+
+If the call is a macro, hovering *again* will also show macro expansion of that macro:
+
+![](https://i.imgur.com/SQtiHzF.png)
+
+![](https://i.imgur.com/niyilGD.png)
+
+### ...go where symbol has definition?
+
+Ctrl+Click on a symbol will open new editor with a file containing source, if there is such file
+
+### ...get context help?
+
+When you are typing, you get automatic contextual help of available functions and macros
+
+![](https://i.imgur.com/cP5Wao1.png)
+
+### ...change colors of elements?
+
+For coloring to work completely, SBCL has to be running. This is also reason default color preview in Jetbrains IDE won't preview correctly. 
+
+- Open the Settings Menu,
+- Navigate to Editor > Color Scheme > Common Lisp
+- Change colors to your liking (if need more help check Intellij help)
+
+![](https://i.imgur.com/188AOEc.png)
+
+### ...change indentation settings?
+
+You can change some indentation settings for every common lisp project in "Settings > Editor > Common Lisp Indentation"
+
+![](https://i.imgur.com/9ecm8YX.png)
+
+Or you can also change project specific ones in "Project > Common Lisp Indentation (Project)"
+
+![](https://i.imgur.com/Ezr3R88.png)
+
+If "Apply indentation rules" is checked, SLT will try to indent according to simplified slime indentation rules. It will also work with user generated macros and their `&body` argument position.
