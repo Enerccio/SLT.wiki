@@ -1,3 +1,5 @@
+**This guide is for version 0.3.0 and up unless mentioned otherwise!**
+
 # Installation
 
 ## Windows
@@ -61,3 +63,26 @@ You can stop the instance by following red button. If you get this error you nee
 
 ![](https://i.imgur.com/Cdf7aMb.png)
 
+## How to..
+
+### ...open REPL?
+
+Click on the "Create Lisp REPL" `+` button in `Common Lisp` toolbar.
+
+![](https://i.imgur.com/y8Emb7M.png)
+
+To evaluate expression add one blank line at the end. You can use arrows to get to previous expressions and such.
+
+![](https://i.imgur.com/fy19YeL.png)
+
+### ...create lisp file?
+
+Right click on folder and then "New > Asdf system/Common Lisp Lisp File/Common Lisp CL File" to create basic template
+
+![](https://i.imgur.com/Eu3s9Uu.png) 
+
+### ...evaluate lisp file?
+
+Right click on a file in project explorer and pick Evaluate File option:
+
+![](https://i.imgur.com/xztgECF.png)
