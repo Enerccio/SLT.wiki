@@ -83,9 +83,10 @@ Since I don't own Mac you are on your own. But `brew` can probably be used or yo
 Installing SBCL from repo works and usually all you need to enter into path is sbcl. Install quicklisp via 
 
 `$ curl -o /tmp/ql.lisp http://beta.quicklisp.org/quicklisp.lisp`
+
 `$ sbcl --no-sysinit --no-userinit --load /tmp/ql.lisp --eval '(quicklisp-quickstart:install :path "~/.quicklisp") --quit`
 
-To set up SDK, follow `Windows` guide above but usually if sbcl is in path, simple `sbcl` is all that is required. Quicklisp path must be filled though.
+To set up SDK, follow `Windows` guide above but usually if sbcl is in path, simple `sbcl` is all that is required. Quicklisp path must be filled though, which, if you used previous commands to install quicklisp is `~/.quicklisp/setup.lisp`.
 
 # Usage
 
