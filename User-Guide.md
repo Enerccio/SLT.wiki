@@ -2,6 +2,8 @@
 
 # Installation
 
+## Plugin Installation
+
 ## Windows
 
 ### Manual Installation
