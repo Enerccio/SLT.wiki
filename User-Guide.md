@@ -4,6 +4,28 @@
 
 ## Plugin Installation
 
+Download plugin for your IDE from releases and install it via file.
+
+_ie_ File->Settings->Plugin, click on gear icon and then 'Install plugin from disk' 
+and then select the downloaded zip (do not unzip the zip)
+
+To find out which release applies to you check this table:
+
+| Jetbrains IDE Variant |         Plugin name pattern |
+|-----------------------|----------------------------:|
+| CLion                 | slt-_version_-signed-CL.zip |
+| GoLand                | slt-_version_-signed-GO.zip |
+| Intellij Community    | slt-_version_-signed-IC.zip |
+| Intellij Ultimate     | slt-_version_-signed-IU.zip |
+| PyCharm               | slt-_version_-signed-PY.zip |
+| PyCharm Community     | slt-_version_-signed-PC.zip |
+| Rider                 | slt-_version_-signed-RD.zip |
+
+PhpStorm is coming when I read how to build it correctly since just swapping
+the type does not work. 
+
+Continue with installation of SDK below:
+
 ## Windows
 
 ### Automatic Download
