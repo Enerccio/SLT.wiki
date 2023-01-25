@@ -158,7 +158,9 @@ You can select actions what to do on the left. If actions require parameters you
 
 You can also click on frames to see variables. Click on frame will also open up source location, if available.
 
-*todo add example from linux, I have no sources on windows*
+*this example is from linux where I have SBCL sources available*
+
+![](https://i.imgur.com/djA7qJs.png)
 
 ![](https://i.imgur.com/dEFEuCQ.png)
 
