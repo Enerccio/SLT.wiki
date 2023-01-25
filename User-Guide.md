@@ -1,18 +1,46 @@
 # Installation
 
-
-
 ## Windows
 
 ### Manual Installation
 
-Download SBCL from http://prdownloads.sourceforge.net/sbcl/sbcl-2.3.0-x86-64-windows-binary.msi and install it. In the IDE open `Settings > Languages & Frameworks > Common Lisp SDKs`, then click on `Add New SBCL SDK` 
+- Download SBCL from http://prdownloads.sourceforge.net/sbcl/sbcl-2.3.0-x86-64-windows-binary.msi and install it. 
+- Download quicklisp from https://beta.quicklisp.org/quicklisp.lisp and save it to some folder, in my example `D:\lisp`
+- Start command line and navigate to folder with `quicklisp.lisp` (ie in my example `D:\lisp` (`D:` and `cd lisp`))
+- Type `sbcl` - it should be on path if you installed it via msi binary
+- Type `(load "quicklisp.lisp")` and press enter
+
+![]( https://i.imgur.com/RxDraZX.png)
+
+- It should end with `T`. Then type `(quicklisp-quickstart:install)` end press enter. After download it should look like this:
+
+![](https://i.imgur.com/uGAT6vz.png)
+
+- Quicklisp is now installed in your home directory (`C:\Users\<name>\quicklisp`)
+
+- In the IDE open `Settings > Languages & Frameworks > Common Lisp SDKs`, then click on `Add New SBCL SDK` 
 
 ![](https://i.imgur.com/QZa9MAk.png)
 
+- Then locate sbcl.exe for SBCL executable.
+
+![](https://i.imgur.com/MRoOQBY.png)
+
+- Same with SBCL.core file. Then find your `setup.lisp` inside `quicklisp` folder in your home and add it to the sdk. Should look like this when filled:
+
+![](https://i.imgur.com/0cdfN8U.png)
+
+- Clicking on `Verify SBCL SDK` will download all necessary libraries requires and will verify the SDK. Wait until verification is finished, it can take some time to download all dependencies. Click `Save` and then `Apply` to add your SDK.
+
+- Then go to `Project: <yourprojectname> > Common Lisp SDK` and click the refresh icon and select your installed SDK from the menu and hit `Apply`
+
+![](https://i.imgur.com/t00Re6i.png)
+
+- Done!
+
 ## Mac 
 
-Since I don't own Mac you are on your own. But `brew` can probably be used or some other measures.
+Since I don't own Mac you are on your own. But `brew` can probably be used or you can google how to get sbcl on mac. Rest should be the same for linux version.
 
 ## Linux
 
