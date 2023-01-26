@@ -141,7 +141,7 @@ There are options when you right click:
 - `Evaluate Previous S-Expression` will evaluate S-Expression left of cursor. Will also select the evaluated expression.
 - - Default key combination: **Ctrl+Alt+E**
 
-- `Evaluate Next S-Expression` will evaluate S-Expression cursor is in. Will also select the evaluated expression.
+- `Evaluate Next S-Expression` will evaluate S-Expression to the right of the cursor. Will also select the evaluated expression.
 - - Default key combination: **Ctrl+Alt+Q**
 
 ![](https://i.imgur.com/1SGXsy8.png)
