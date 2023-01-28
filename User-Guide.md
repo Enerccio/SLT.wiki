@@ -192,6 +192,12 @@ When you are typing, you get automatic contextual help of available functions an
 
 ![](https://i.imgur.com/cP5Wao1.png)
 
+### ...search symbols?
+
+Shift+shift gives context help. 
+
+![](https://i.imgur.com/gr36SGi.png)
+
 ### ...change colors of elements?
 
 For coloring to work completely, SBCL has to be running. This is also reason default color preview in Jetbrains IDE won't preview correctly. 
