@@ -1,4 +1,4 @@
-**This guide is for version 0.3.0 and up unless mentioned otherwise!**
+**This guide is for version 0.3.1 and up unless mentioned otherwise!**
 
 # Installation
 
