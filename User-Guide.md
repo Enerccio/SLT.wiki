@@ -66,9 +66,11 @@ Continue with installation of SDK below:
 
 - Clicking on `Verify SBCL SDK` will download all necessary libraries requires and will verify the SDK. Wait until verification is finished, it can take some time to download all dependencies. Click `Save` and then `Apply` to add your SDK.
 
-- Then go to `Project: <yourprojectname> > Common Lisp SDK` and click the refresh icon and select your installed SDK from the menu and hit `Apply`
+- Then go to `Languages And Settings > Common Lisp SDK` and click the refresh icon and select your installed SDK from the menu and hit `Apply`
 
-![](https://i.imgur.com/t00Re6i.png)
+_This is a change from 0.3.0! to accommodate deprecated `Project` setting_
+
+![](https://i.imgur.com/qmCBHXX.png)
 
 - Done!
 
@@ -214,9 +216,11 @@ You can change some indentation settings for every common lisp project in "Setti
 
 ![](https://i.imgur.com/9ecm8YX.png)
 
-Or you can also change project specific ones in "Project > Common Lisp Indentation (Project)"
+Or you can also change project specific ones in "Editor > Common Lisp Indentation (Project)"
 
-![](https://i.imgur.com/Ezr3R88.png)
+_This is a change from 0.3.0! to accommodate deprecated `Project` setting_
+
+![](https://i.imgur.com/K9YKDhO.png)
 
 If "Apply indentation rules" is checked, SLT will try to indent according to simplified slime indentation rules. It will also work with user generated macros and their `&body` argument position.
 
