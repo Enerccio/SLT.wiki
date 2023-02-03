@@ -219,3 +219,17 @@ Or you can also change project specific ones in "Project > Common Lisp Indentati
 ![](https://i.imgur.com/Ezr3R88.png)
 
 If "Apply indentation rules" is checked, SLT will try to indent according to simplified slime indentation rules. It will also work with user generated macros and their `&body` argument position.
+
+### ...show threads?
+
+Click on `Lisp Instance Information` 
+
+![](https://i.imgur.com/NKpwFxR.png)
+
+You can select a thread and stop/kill it with buttons. 
+
+### ...show argument list? 
+If you are inside function call, you can press `Ctrl+P` to show argument list:
+
+![](https://i.imgur.com/at6SfNv.png)
+
