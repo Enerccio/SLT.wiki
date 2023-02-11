@@ -237,3 +237,8 @@ If you are inside function call, you can press `Ctrl+P` to show argument list:
 
 ![](https://i.imgur.com/at6SfNv.png)
 
+### ...enable spell checking?
+
+*new from 0.4.0*
+
+Spell checking is enabled by default but file has to be under content root (File>Project Structure>Modules) 
