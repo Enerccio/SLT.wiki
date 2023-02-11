@@ -239,6 +239,16 @@ If you are inside function call, you can press `Ctrl+P` to show argument list:
 
 ### ...enable spell checking?
 
-*new from 0.4.0*
+**new from 0.4.0**
 
 Spell checking is enabled by default but file has to be under content root (File>Project Structure>Modules) 
+
+## Other Implementations
+
+**new from 0.4.0**
+
+SLT works with these implementations to a degree: SBCL, ABCL, CCL, Allegro CL, CMUCL. Each version is configured as SDK. You can check [FEATURES.md](https://github.com/Enerccio/SLT/blob/master/FEATURES.md) file to see which parts of SLT are supported for that implementation.
+
+### What about roswell?
+
+You can use roswell in case of binary executable for executable path. Just use `ros run` instead of path to `sbcl` and it will work just fine. 
