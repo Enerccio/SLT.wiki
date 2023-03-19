@@ -253,7 +253,7 @@ SLT works with these implementations to a degree: SBCL, ABCL, CCL, Allegro CL, C
 
 You can use roswell in case of binary executable for executable path. Just use `ros run` instead of path to `sbcl` and it will work just fine. 
 
-### Common Lisp Hyperspec integration
+## Common Lisp Hyperspec integration
 
 **new from 0.5.0**
 
