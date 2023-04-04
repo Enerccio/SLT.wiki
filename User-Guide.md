@@ -116,7 +116,7 @@ To evaluate expression add one blank line at the end. You can use arrows to get 
 
 You can click on result to see it in inspector.
 
-![](https://imgur.com/a/bPO1NJR)
+![](https://i.imgur.com/rGi0Bvy.png)
 
 ### ...create lisp file?
 
