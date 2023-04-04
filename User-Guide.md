@@ -112,6 +112,12 @@ To evaluate expression add one blank line at the end. You can use arrows to get 
 
 ![](https://i.imgur.com/fy19YeL.png)
 
+**new from 0.5.1**
+
+You can click on result to see it in inspector.
+
+![](https://imgur.com/a/bPO1NJR)
+
 ### ...create lisp file?
 
 Right click on folder and then "New > Asdf system/Common Lisp Lisp File/Common Lisp CL File" to create basic template
