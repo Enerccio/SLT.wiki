@@ -184,11 +184,11 @@ Hovering over a symbol will show documentation retrieved from SBCL:
 
 ![](https://i.imgur.com/N47S3lS.png)
 
-If the call is a macro, hovering *again* will also show macro expansion of that macro:
+### ...macroexpand?
 
-![](https://i.imgur.com/SQtiHzF.png)
+**new from 0.5.1**
 
-![](https://i.imgur.com/niyilGD.png)
+You can macroexpand by right clicking in editor in a form and then choose _Macroexpand_ option. Result will be show in the popup.
 
 ### ...go where symbol has definition?
 
