@@ -9,20 +9,7 @@ Download plugin for your IDE from releases and install it via file.
 _ie_ File->Settings->Plugin, click on gear icon and then 'Install plugin from disk' 
 and then select the downloaded zip (do not unzip the zip)
 
-To find out which release applies to you check this table:
-
-| Jetbrains IDE Variant |         Plugin name pattern |
-|-----------------------|----------------------------:|
-| CLion                 | slt-_version_-signed-CL.zip |
-| GoLand                | slt-_version_-signed-GO.zip |
-| Intellij Community    | slt-_version_-signed-IC.zip |
-| Intellij Ultimate     | slt-_version_-signed-IU.zip |
-| PyCharm               | slt-_version_-signed-PY.zip |
-| PyCharm Community     | slt-_version_-signed-PC.zip |
-| Rider                 | slt-_version_-signed-RD.zip |
-
-PhpStorm is coming when I read how to build it correctly since just swapping
-the type does not work. 
+_You no longer need different plugin versions!_
 
 Continue with installation of SDK below:
 
@@ -76,7 +63,27 @@ _This is a change from 0.3.0! to accommodate deprecated `Project` setting_
 
 ## Mac 
 
-Since I don't own Mac you are on your own. But `brew` can probably be used or you can google how to get sbcl on mac. Rest should be the same as for linux version.
+### User submitted guide from @chlebik
+
+* Install *SBCL* by simply using *brew*
+
+```bash
+brew install sbcl
+```
+
+* Second step is to install *QuickLisp*. The [official site](https://www.quicklisp.org/beta/#installation) has a detailed instruction just for 
+MacOS users. Below I'm presenting the steps I've taken to install it.
+
+```bash
+curl -O https://beta.quicklisp.org/quicklisp.lisp       # Best way is to download to your home directory
+curl -O https://beta.quicklisp.org/quicklisp.lisp.asc
+gpg --verify quicklisp.lisp.asc quicklisp.lisp          # Did not work due to missing gpg command, but that's not critical
+sbcl --load quicklisp.lisp                                       
+```
+
+After issuing last command REPL is opened, and installation is as simple as just following the instructions. The ones that are mentioned in the Windows installation section seems to be exactly the same as for MacOS.
+
+* In order to setup the plugin you need to add *SBCL* to the list of the existing SDKs, the same way as in the Windows installation steps. **IMPORTANT!** Even after I've added *SBCL* executables to the config, provided *QuickLisp* path, verifying the  whole thing, Intellij still did not was able to see the SDK in the toolbar or specific SDK config. I had to restart  IDE in order for it to refresh the list. After that, *SBCL* is present in the SDK lists, and can be chosen as a default one. 
 
 ## Linux
 
